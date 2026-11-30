@@ -64,11 +64,11 @@
           <h1 class="home__title">
             Hi,<br />I'am <span class="home__title-color">Gokul krishnan</span
             ><br />
-            java Developer
+            AI Engineer
           </h1>
 
           <a
-            href="./assets/FIles/Gokulkrishnan_Resume.pdf"
+            href="assets/Files/GokulKrishnan_Resume_2026_Updated.pdf"
             download
             class="button"
             >Resume</a
@@ -121,22 +121,23 @@
       <section class="about section" id="about">
         <h2 class="section-title">About</h2>
 
-        <div class="about__container bd-grid">
-          <div class="about__img">
-            <img src="assets/img/Gokulimg.png" alt="" />
+        <div class="about__bento bd-grid">
+          <div class="bento__box bento__img">
+            <img src="assets/img/Gokulimg.png" alt="Gokul Krishnan" />
           </div>
-
-          <div>
+          <div class="bento__box bento__text">
             <h2 class="about__subtitle">I'am Gokul krishnan</h2>
             <p class="about__text">
-              a dedicated and results-driven Java Developer with strong
-              expertise in Java programming, Spring Boot for developing
-              enterprise-grade applications, and SQL for effective database
-              management. I am passionate about designing and implementing
-              scalable, high-performance backend systems and contributing to
-              seamless user experiences through innovative and robust software
-              solutions.
+              I am an AI Engineer with 1.5 years of experience designing,
+              building, and deploying LLM applications for clients in
+              insurance, healthcare, and education. I specialize in building
+              RAG systems with LangChain, LangGraph, Gemini, and Qdrant, as well
+              as developing OCR and LLM document-extraction pipelines.
             </p>
+          </div>
+          <div class="bento__box bento__stats">
+            <div class="stat"><h3>1.5+</h3><p>Years Exp</p></div>
+            <div class="stat"><h3>10+</h3><p>AI Projects</p></div>
           </div>
         </div>
       </section>
@@ -147,37 +148,20 @@
 
         <div class="skills__container bd-grid">
           <div>
-            <h2 class="skills__subtitle">Profesional Skills</h2>
-
-            <div class="skills__data">
-              <div class="skills__names">
-                <i class="bx bxl-java skills__icon" style="font-size: 2rem"></i>
-                <span class="skills__name">JAVA</span>
-              </div>
-              <div class="skills__bar skills__html"></div>
-              <div>
-                <span class="skills__percentage">90%</span>
-              </div>
-            </div>
-            <div class="skills__data">
-              <div class="skills__names">
-                <i class="bx bxl-spring-boot skills__icon"></i>
-                <span class="skills__name">SPRING BOOT</span>
-              </div>
-              <div class="skills__bar skills__css"></div>
-              <div>
-                <span class="skills__percentage">85%</span>
-              </div>
-            </div>
-            <div class="skills__data">
-              <div class="skills__names">
-                <i class="bx bxs-data skills__icon"></i>
-                <span class="skills__name">SQl</span>
-              </div>
-              <div class="skills__bar skills__html"></div>
-              <div>
-                <span class="skills__percentage">90%</span>
-              </div>
+            <h2 class="skills__subtitle">Tech Stack</h2>
+            <div class="skills__badges">
+              <span class="badge">Python</span>
+              <span class="badge">Java</span>
+              <span class="badge">C#</span>
+              <span class="badge">FastAPI</span>
+              <span class="badge">Spring Boot</span>
+              <span class="badge">LangChain</span>
+              <span class="badge">LangGraph</span>
+              <span class="badge">Gemini</span>
+              <span class="badge">Qdrant</span>
+              <span class="badge">Docker</span>
+              <span class="badge">Nginx</span>
+              <span class="badge">SQL</span>
             </div>
           </div>
 
@@ -192,23 +176,26 @@
         <h2 class="section-title">Work</h2>
 
         <div class="work__container bd-grid">
-          <a
-            href="https://github.com/Gokul200215/Java-Project.git"
-            target="_blank"
-            class="work__img"
-          >
-            <img src="assets/img/JavaImg2.jpg" alt="" />
-          </a>
-          <a
-            href="https://github.com/Gokul200215/Sql-project.git"
-            target="_blank"
-            class="work__img"
-          >
-            <img src="assets/img/mysqlimg.png" alt="" />
-          </a>
-          <a href="" class="work__img">
-            <img src="assets/img/pending-real-estate2.webp" alt="" />
-          </a>
+          <div class="work__card">
+            <img src="assets/img/work1.jpg" alt="SmartTech" />
+            <div class="work__overlay"><h3>SmartTech</h3></div>
+          </div>
+          <div class="work__card">
+            <img src="assets/img/work2.jpg" alt="AI Tutor" />
+            <div class="work__overlay"><h3>AI Tutor</h3></div>
+          </div>
+          <div class="work__card">
+            <img src="assets/img/work4.jpg" alt="Pet Care Pharmacy" />
+            <div class="work__overlay"><h3>Pet Care Pharmacy</h3></div>
+          </div>
+          <div class="work__card">
+            <img src="assets/img/work5.jpg" alt="AI Video" />
+            <div class="work__overlay"><h3>AI Video</h3></div>
+          </div>
+          <div class="work__card">
+            <img src="assets/img/work6.jpg" alt="AI Image" />
+            <div class="work__overlay"><h3>AI Image</h3></div>
+          </div>
         </div>
       </section>
 
@@ -222,31 +209,38 @@
             action="https://formspree.io/f/xldgjqpg"
             method="post"
           >
-            <input
-              name="name"
-              type="text"
-              placeholder="Name"
-              class="contact__input"
-              id="form_name"
-              required
-            />
-            <input
-              name="gmail"
-              type="mail"
-              placeholder="Email"
-              class="contact__input"
-              id="form_mail"
-              required
-            />
-            <textarea
-              name="message"
-              id="form_message"
-              cols="0"
-              rows="5"
-              class="contact__input"
-              required
-            ></textarea>
-            <input type="submit" value="Send" class="contact__button button" />
+            <div class="form__group">
+              <input
+                name="name"
+                type="text"
+                placeholder="Name"
+                class="contact__input"
+                id="form_name"
+                required
+              />
+            </div>
+            <div class="form__group">
+              <input
+                name="gmail"
+                type="mail"
+                placeholder="Email"
+                class="contact__input"
+                id="form_mail"
+                required
+              />
+            </div>
+            <div class="form__group">
+              <textarea
+                name="message"
+                id="form_message"
+                cols="0"
+                rows="5"
+                placeholder="Message"
+                class="contact__input"
+                required
+              ></textarea>
+            </div>
+            <input type="submit" value="Send Message" class="contact__button button" />
           </form>
         </div>
       </section>
